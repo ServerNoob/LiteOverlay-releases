@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0
+
+LiteOverlay now keeps itself up to date.
+
+- Once a day it checks for a new version and lets you know with a notification. Click it, or **Update to...** in the tray menu, to see what's new and update. LiteOverlay restarts on the new version, and your settings are kept
+- Check any time with **Check for updates...** in the tray menu or **Check now** in Settings, or turn daily checks off there
+- **Install from file...** in Settings installs a LiteOverlay zip you downloaded yourself
+- Downloads are checked against GitHub's fingerprint of the file before anything is installed, and if an update can't be installed your current version is left as it was
+
 ## 1.0.0
 
 The first release: a tiny, click-through performance overlay for whatever app or game is focused.

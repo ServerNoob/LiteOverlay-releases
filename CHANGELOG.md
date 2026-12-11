@@ -1,6 +1,6 @@
 # Changelog
 
-## 27.0
+## 1.0.0
 
 The first release: a tiny, click-through performance overlay for whatever app or game is focused.
 

@@ -1,0 +1,26 @@
+LiteOverlay License
+
+Copyright (c) 2026 ServerNoob. All rights reserved.
+
+LiteOverlay is free. You may download it from the official releases page
+(https://github.com/ServerNoob/LiteOverlay-releases/releases), install it on any number
+of computers you use, and use it for any purpose, including commercial work, streaming
+and recording.
+
+You may not:
+- sell LiteOverlay, or charge for access to it;
+- share modified copies of LiteOverlay, or publish LiteOverlay under another name;
+- reverse engineer, decompile or disassemble LiteOverlay, except where the law allows it
+  regardless of this limit;
+- host LiteOverlay for download somewhere else. Share a link to the releases page instead,
+  so people get the official version and its updates.
+
+LiteOverlay comes with a third-party component (Intel PresentMon), which is covered by
+its own license, not by this one. See THIRD-PARTY-NOTICES.txt.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

@@ -41,8 +41,15 @@ GPU 97% 65°C | VRAM 8.1/24GB | CPU 23% | RAM 15.7/64GB | FPS 144 6.9ms 1% 118 |
 ## Updating
 
 See what's new in each version in [CHANGELOG.md](CHANGELOG.md), or on the
-[releases page](https://github.com/ServerNoob/LiteOverlay-releases/releases). To update, download the new zip and
-replace the files in your `LiteOverlay` folder. Your settings are kept in `LiteOverlay.ini`.
+[releases page](https://github.com/ServerNoob/LiteOverlay-releases/releases).
+
+LiteOverlay checks for new versions once a day and shows a notification when one is out. Click it, or
+**Update to...** in the tray menu, then **Yes**, and it restarts on the new version with your settings kept.
+You can also use **Check for updates...** in the tray menu, turn daily checks off in **Settings → Updates**, or
+use **Install from file...** there with a zip downloaded from this page.
+
+On version 1.0.0, which can't update itself yet, download the new zip once and replace the files in your
+`LiteOverlay` folder. Your settings are kept in `LiteOverlay.ini`.
 
 ## License
 

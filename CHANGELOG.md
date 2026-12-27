@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.2.0
+
+Fixes, most of them to make sure LiteOverlay does nothing in the background when it's hidden or closed. It looks the same and keeps your settings.
+
+- PresentMon's background event tracing now stops when you exit or hide the overlay or switch to the desktop. Before, it could keep running and collecting events until you restarted your PC. If an older version left it running, it's stopped when you start this one as administrator
+- Hiding the overlay now also stops its own frame tracking, so a hidden overlay does nothing
+- Without administrator rights, latency says **needs admin** instead of a piece of an error message
+- **Start with Windows** is only ticked if it starts this copy. If you've moved the folder, tick it again as administrator and it's corrected
+- Single line layout: fixed a crash when nothing you'd picked was available, a missing space when only one stat is on, and the graph not showing on its own
+- The settings window resizes properly when moved to a screen with different scaling, and a refresh rate you set by hand in the ini file is kept
+- After switching apps, latency from the previous app is no longer shown for the new one
+- Updates are only installed if GitHub provides a fingerprint to check the download against
+
 ## 1.1.0
 
 LiteOverlay now keeps itself up to date.
